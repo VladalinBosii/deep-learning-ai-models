@@ -12,6 +12,9 @@ torch>=2.0
 torchvision>=0.15
 tensorboard>=2.13
 
+# Grad-CAM for model explainability
+grad-cam>=1.5.0
+
 # Additional utilities
 pillow>=9.5  # Image handling (used by torchvision)
 
